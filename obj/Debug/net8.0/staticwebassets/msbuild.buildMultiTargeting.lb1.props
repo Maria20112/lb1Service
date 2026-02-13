@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\lb1.props" />
+</Project>

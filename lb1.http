@@ -1,0 +1,14 @@
+@lb1_HostAddress = http://localhost:5075
+
+GET {{lb1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+POST {{lb1_HostAddress}}/space/
+Content-Type: application/json
+
+PUT {{lb1_HostAddress}}/space/3
+Content-Type: application/json
+
+DELETE {{lb1_HostAddress}}/space/3
+
+###
